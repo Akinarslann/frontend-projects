@@ -1,0 +1,15 @@
+[submodule "ageCalculator"]
+	path = ageCalculator
+	url = https://github.com/Akinarslann/ageCalculator.git
+[submodule "Calculator"]
+	path = Calculator
+	url = https://github.com/Akinarslann/Calculator.git
+[submodule "FirstBootstrap"]
+	path = FirstBootstrap
+	url = https://github.com/Akinarslann/FirstBootstrap.git
+[submodule "LearningFrontend"]
+	path = LearningFrontend
+	url = https://github.com/Akinarslann/LearningFrontend.git
+[submodule "WebDev"]
+	path = WebDev
+	url = https://github.com/Akinarslann/WebDev.git
